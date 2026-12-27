@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marquee Signal</title>
+<meta name="description" content="Software that follows film reviews as they are published and estimates where a film's critic score will land.">
+<style>
+:root{--bg:#f6f7f4;--ink:#17201c;--soft:#55615b;--line:#d5dad3;--accent:#0b6b4f}
+@media (prefers-color-scheme:dark){:root{--bg:#111714;--ink:#edf2ee;--soft:#a3b0a9;--line:#2b3631;--accent:#63cfa6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:680px;margin:0 auto;padding:72px 24px 56px}
+.name{font:600 16px/1.4 system-ui,sans-serif;color:var(--accent);margin:0 0 40px}
+h1{font-size:clamp(32px,6vw,46px);line-height:1.15;font-weight:500;margin:0 0 20px;text-wrap:balance}
+h2{font:600 18px/1.4 system-ui,sans-serif;margin:48px 0 8px;padding-top:24px;border-top:1px solid var(--line)}
+p{margin:0 0 14px}.lead{font-size:20px;color:var(--soft)}
+a{color:var(--accent);text-underline-offset:3px}a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+footer{margin-top:56px;font:14px/1.5 system-ui,sans-serif;color:var(--soft)}
+</style>
+</head>
+<body>
+<main>
+<p class="name">Marquee Signal</p>
+<h1>Following film reviews as they are published</h1>
+<p class="lead">Marquee Signal finds new film reviews, judges whether each one is positive or negative, and estimates where a film's overall critic score will land.</p>
+<h2>What it does</h2>
+<p>It gathers published reviews, uses AI models to classify them, and combines them with past data into a range of likely final scores.</p>
+<h2>Where it stands</h2>
+<p>This is an early project built and used by one person. It is not a public product.</p>
+<footer>Marquee Signal is an independent project and is not affiliated with any review site or studio.</footer>
+</main>
+</body>
+</html>
